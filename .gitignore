@@ -1,0 +1,27 @@
+# Operating systems
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+
+# Editors and temporary files
+.vscode/
+.idea/
+*.swp
+*~
+*.log
+
+# Local tooling
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+coverage/
